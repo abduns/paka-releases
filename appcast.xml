@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Paka</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Fri, 18 Dec 2026 00:32:05 +0800</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/abduns/paka-releases/releases/download/v1.0.0/Paka-1.0.0.dmg" length="8185472" type="application/octet-stream" sparkle:edSignature="ZyFVM0nYEh0LVUEpIEA0L4Q2zs/6dRZLpjhyxVqPQNgEasskFL0gmW8bFS35PZpDq9/LzAKqdAw4pd49fImGDg=="/>
+        </item>
+    </channel>
+</rss>
