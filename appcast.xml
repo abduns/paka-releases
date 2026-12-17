@@ -3,6 +3,20 @@
     <channel>
         <title>Paka</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Fri, 18 Dec 2026 03:28:14 +0800</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- **A new scan animation.** While Smart Care and the other scans run, you can watch the apps whose junk Paka finds get gathered into Paka's tray, one by one.
+- **Smoother start.** Pressing Run now hands off to the scan with a short animation instead of a jump cut.
+- **A cleaner finish.** When a job is done, a check drops into the tray.
+]]></description>
+            <enclosure url="https://github.com/abduns/paka-releases/releases/download/v1.1.0/Paka-1.1.0.dmg" length="8253295" type="application/octet-stream" sparkle:edSignature="IgHQwTjibu/AJZkmGy49oI6Ql0rXuLlaFXA1EUxDQf9I5mebXJzT1QQUouJNd/3pdrPqBYEeB6SAflMPhXIICg=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Fri, 18 Dec 2026 00:32:05 +0800</pubDate>
             <sparkle:version>1</sparkle:version>
