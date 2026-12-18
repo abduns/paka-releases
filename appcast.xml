@@ -3,6 +3,21 @@
     <channel>
         <title>Paka</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Fri, 18 Dec 2026 14:47:23 +0800</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- **Your last scan is kept.** Results from Smart Care, Cleanup, Large Files and every other scan stay put when you switch tools or quit Paka, and each one says when it ran ("Scanned today at 14:32").
+- **A new scan animation.** A smooth ring shows how far along a scan is, based on how long the same scan took last time.
+- **A clearer Storage Map.** Blocks are colored by what fills them: your files, photos and video, apps, developer tools, caches, cloud files and the Trash. A bar on top shows the mix at a glance; click a kind to highlight it on the map.
+- **Know what to do next.** Click any block to see how big it is, what changed since your last scan, what's inside, and a one-click way to free it with the right tool. Double-click a folder to go inside.
+]]></description>
+            <enclosure url="https://github.com/abduns/paka-releases/releases/download/v1.2.0/Paka-1.2.0.dmg" length="9600424" type="application/octet-stream" sparkle:edSignature="9vyPKUZEHIILlerxxtpEMkIFx9wZDMggfBMTKgiTZM+W7vpxYKjBXVZJrXfLeL9nRRjI1+Rh5jTCzic7YcsgBw=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Fri, 18 Dec 2026 03:28:14 +0800</pubDate>
             <sparkle:version>2</sparkle:version>
