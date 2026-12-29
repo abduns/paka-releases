@@ -3,6 +3,20 @@
     <channel>
         <title>Paka</title>
         <item>
+            <title>1.3.1</title>
+            <pubDate>Tue, 29 Dec 2026 20:40:42 +0700</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- **Put Back only restores what Paka removed.** After the Trash was emptied, Put Back could offer a different item that had the same name. It now checks that it's the very same item.
+- **A shorter Put Back list.** Items that are no longer in the Trash fold into one line per cleanup. Click it to see what they were. The size next to each cleanup counts only what you can still put back.
+- **Always up to date.** Paka checks the Trash again whenever you come back to it, and notices sooner when you've turned on Full Disk Access.
+]]></description>
+            <enclosure url="https://github.com/abduns/paka-releases/releases/download/v1.3.1/Paka-1.3.1.dmg" length="8717369" type="application/octet-stream" sparkle:edSignature="vjj7JtVZ7DooZrtbzbdGpD+3D211Peq0uWvyHMIbhe6iR5xS3BMOlT9tf/o/hlPmj5iSudhagek1c9naBH/XAw=="/>
+        </item>
+        <item>
             <title>1.3.0</title>
             <pubDate>Tue, 29 Dec 2026 19:04:13 +0700</pubDate>
             <sparkle:version>4</sparkle:version>
@@ -30,20 +44,6 @@
 - **Know what to do next.** Click any block to see how big it is, what changed since your last scan, what's inside, and a one-click way to free it with the right tool. Double-click a folder to go inside.
 ]]></description>
             <enclosure url="https://github.com/abduns/paka-releases/releases/download/v1.2.0/Paka-1.2.0.dmg" length="9600424" type="application/octet-stream" sparkle:edSignature="9vyPKUZEHIILlerxxtpEMkIFx9wZDMggfBMTKgiTZM+W7vpxYKjBXVZJrXfLeL9nRRjI1+Rh5jTCzic7YcsgBw=="/>
-        </item>
-        <item>
-            <title>1.1.0</title>
-            <pubDate>Fri, 18 Dec 2026 03:28:14 +0800</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## What's new
-
-- **A new scan animation.** While Smart Care and the other scans run, you can watch the apps whose junk Paka finds get gathered into Paka's tray, one by one.
-- **Smoother start.** Pressing Run now hands off to the scan with a short animation instead of a jump cut.
-- **A cleaner finish.** When a job is done, a check drops into the tray.
-]]></description>
-            <enclosure url="https://github.com/abduns/paka-releases/releases/download/v1.1.0/Paka-1.1.0.dmg" length="8253295" type="application/octet-stream" sparkle:edSignature="IgHQwTjibu/AJZkmGy49oI6Ql0rXuLlaFXA1EUxDQf9I5mebXJzT1QQUouJNd/3pdrPqBYEeB6SAflMPhXIICg=="/>
         </item>
     </channel>
 </rss>
