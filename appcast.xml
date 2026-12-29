@@ -3,6 +3,20 @@
     <channel>
         <title>Paka</title>
         <item>
+            <title>1.3.0</title>
+            <pubDate>Tue, 29 Dec 2026 19:04:13 +0700</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## What's new
+
+- **A 30-day free trial, then buy once.** Every feature works for 30 days from this update, with no key, card or account. After that, scans, Put Back, Security and Malware Removal stay free, and removing things needs a license. It's a one-time purchase, not a subscription.
+- **A License page in Settings.** Enter your key there, or remove it to use it on another Mac.
+- **Still private.** Paka contacts the license server only once you enter a key. It sends the key, its activation ID and your Mac's model, nothing about your files.
+]]></description>
+            <enclosure url="https://github.com/abduns/paka-releases/releases/download/v1.3.0/Paka-1.3.0.dmg" length="9738215" type="application/octet-stream" sparkle:edSignature="ceUCLPt86e47FGKuQXwWg3IjD29LH5Rxjc61xBQKqUCv2D1e4o22TKfO18PgFf4RJ3CphqSGl8aoyr6dkIE1AA=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Fri, 18 Dec 2026 14:47:23 +0800</pubDate>
             <sparkle:version>3</sparkle:version>
@@ -30,14 +44,6 @@
 - **A cleaner finish.** When a job is done, a check drops into the tray.
 ]]></description>
             <enclosure url="https://github.com/abduns/paka-releases/releases/download/v1.1.0/Paka-1.1.0.dmg" length="8253295" type="application/octet-stream" sparkle:edSignature="IgHQwTjibu/AJZkmGy49oI6Ql0rXuLlaFXA1EUxDQf9I5mebXJzT1QQUouJNd/3pdrPqBYEeB6SAflMPhXIICg=="/>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Fri, 18 Dec 2026 00:32:05 +0800</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/abduns/paka-releases/releases/download/v1.0.0/Paka-1.0.0.dmg" length="8185472" type="application/octet-stream" sparkle:edSignature="ZyFVM0nYEh0LVUEpIEA0L4Q2zs/6dRZLpjhyxVqPQNgEasskFL0gmW8bFS35PZpDq9/LzAKqdAw4pd49fImGDg=="/>
         </item>
     </channel>
 </rss>
